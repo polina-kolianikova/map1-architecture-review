@@ -107,6 +107,5 @@
     ".venv",
     "original Git history",
     "operational recovery records"
-  ],
-  "publication": "Publication follows client acceptance."
+  ]
 }

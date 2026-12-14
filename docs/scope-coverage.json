@@ -4,6 +4,5 @@
   "original_directories": 35,
   "missing_files": [],
   "migration_revisions_unchanged": 47,
-  "source_of_truth": "scope-projection.json",
-  "publication": "Publication follows client acceptance."
+  "source_of_truth": "scope-projection.json"
 }

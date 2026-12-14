@@ -2110,6 +2110,5 @@
     "recovery": "Private operational recovery history and server-state records are not source architecture.",
     "dependency_and_build_trees": "Not source deliverables; local generated artifacts are excluded.",
     "methodology_binaries": "No PDF or other binary methodology/formula documents are copied."
-  },
-  "publication": "Publication follows client acceptance."
+  }
 }

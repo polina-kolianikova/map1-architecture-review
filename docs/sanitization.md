@@ -8,4 +8,4 @@ Original tests that contain private model inputs/outputs or depend on an omitted
 
 Environment values, operational hostname basenames and hardware-volume UUIDs are sanitized. No Mapbox key is supplied. No PDF or binary methodology document is included. The scanner covers the distributable source and a separate generated frontend artifact; dependency trees, local build/cache files and local verification artifacts are excluded from distribution.
 
-Checks are bounded architecture checks, not a formal proof of absence or a claim that the entire original regression suite ran. Publication follows client acceptance.
+Checks are bounded architecture checks, not a formal proof of absence or a claim that the entire original regression suite ran.
